@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio — Développeur Web Front-End" />
+  <title>Portfolio — Ousseynou</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header>
+    <nav aria-label="Navigation principale">
+      <a href="#accueil" aria-current="page">Accueil</a>
+      <a href="#a-propos">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ===================== MAIN ===================== -->
+  <main id="accueil">
+    <!-- ========== HERO / INTRO COURTE (OPTIONNELLE) ========== -->
+    <section aria-labelledby="intro-titre">
+      <h1 id="intro-titre">Ousseynou — Développeur Front-End</h1>
+      <p>Spécialisé en interfaces accessibles, performantes et maintenables. <em>[Court pitch en 1–2 phrases ici]</em>
+      </p>
+    </section>
+
+    <!-- ===================== À PROPOS ===================== -->
+    <section id="a-propos" aria-labelledby="apropos-titre">
+      <h2 id="apropos-titre">À propos</h2>
+
+      <article>
+        <figure>
+          <!-- Remplacez src par votre photo -->
+          <img src="https://via.placeholder.com/240x240.png?text=Votre+Photo" alt="Portrait de Ousseynou" width="240"
+            height="240" />
+          <figcaption>Ousseynou — Développeur Front-End</figcaption>
+        </figure>
+
+        <div>
+
+          <p>
+            Je suis un développeur web junior, passionné par la création d’interfaces modernes et intuitives. Basé à
+            Dakar, je me spécialise dans les technologies front-end et l’écosystème JavaScript.
+
+            <p>
+              Mon objectif est simple : transformer des idées en expériences digitales fluides et accessibles, en
+              alliant design soigné, performance, et bonnes pratiques de développement.
+            </p>
+            <p>
+              Toujours curieux et en apprentissage continu, j’explore des frameworks comme React, Next.js, ou encore
+              Vue.js, afin de construire des projets concrets et évolutifs.
+            </p>
+          </p>
+        </div>
+
+        <ul>
+          <li><strong>Localisation :</strong> <em>[Ville, Pays]</em></li>
+          <li><strong>Expérience :</strong> <em>[X] ans</em></li>
+          <li><strong>Disponible pour :</strong> <em>[Freelance / CDI / Mission]</em></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===================== PROJETS ===================== -->
+    <section id="projets" aria-labelledby="projets-titre">
+      <h2 id="projets-titre">Projets</h2>
+
+      <!-- Projet 1 -->
+      <article aria-labelledby="p1-titre">
+        <header>
+          <h3 id="p1-titre">[Projet 1 — Titre]</h3>
+        </header>
+        <figure>
+          <img src="https://via.placeholder.com/800x450.png?text=Capture+Projet+1" alt="Aperçu du Projet 1" width="800"
+            height="450" />
+          <figcaption>[Courte description visuelle du Projet 1]</figcaption>
+        </figure>
+        <p>
+          <strong>Contexte :</strong> <em>[Objectif du projet, client, problème]</em><br />
+          <strong>Rôle :</strong> <em>[Votre rôle : Intégration, UI, perf, etc.]</em><br />
+          <strong>Technos :</strong> <em>[HTML, CSS, JS, …]</em>
+        </p>
+        <p><a href="#" rel="nofollow">Lien démo</a> · <a href="#" rel="nofollow">Dépôt code</a></p>
+      </article>
+
+      <!-- Projet 2 -->
+      <article aria-labelledby="p2-titre">
+        <header>
+          <h3 id="p2-titre">[Projet 2 — Titre]</h3>
+        </header>
+        <figure>
+          <img src="https://via.placeholder.com/800x450.png?text=Capture+Projet+2" alt="Aperçu du Projet 2" width="800"
+            height="450" />
+          <figcaption>[Courte description visuelle du Projet 2]</figcaption>
+        </figure>
+        <p>
+          <strong>Contexte :</strong> <em>[Objectif du projet]</em><br />
+          <strong>Rôle :</strong> <em>[Votre rôle]</em><br />
+          <strong>Technos :</strong> <em>[HTML, CSS, JS, …]</em>
+        </p>
+        <p><a href="#" rel="nofollow">Lien démo</a> · <a href="#" rel="nofollow">Dépôt code</a></p>
+      </article>
+
+      <!-- Projet 3 -->
+      <article aria-labelledby="p3-titre">
+        <header>
+          <h3 id="p3-titre">[Projet 3 — Titre]</h3>
+        </header>
+        <figure>
+          <img src="https://via.placeholder.com/800x450.png?text=Capture+Projet+3" alt="Aperçu du Projet 3" width="800"
+            height="450" />
+          <figcaption>[Courte description visuelle du Projet 3]</figcaption>
+        </figure>
+        <p>
+          <strong>Contexte :</strong> <em>[Objectif du projet]</em><br />
+          <strong>Rôle :</strong> <em>[Votre rôle]</em><br />
+          <strong>Technos :</strong> <em>[HTML, CSS, JS, …]</em>
+        </p>
+        <p><a href="#" rel="nofollow">Lien démo</a> · <a href="#" rel="nofollow">Dépôt code</a></p>
+      </article>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" aria-labelledby="contact-titre">
+      <h2 id="contact-titre">Contact</h2>
+      <p><em>Vous avez un projet ? Écrivez-moi via ce formulaire.</em></p>
+
+      <form action="#" method="post" aria-describedby="contact-aide">
+        <p id="contact-aide">Tous les champs sont requis.</p>
+
+        <div>
+          <label for="nom">Nom</label>
+          <input type="text" id="nom" name="nom" placeholder="Ousseynou complet" autocomplete="name" required />
+        </div>
+
+        <div>
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="votre@email.com" autocomplete="email" required />
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Décrivez brièvement votre besoin…" rows="6"
+            required></textarea>
+        </div>
+
+        <div>
+          <button type="submit">Envoyer</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <small>&copy; <time datetime="2025">2025</time> Ousseynou. Tous droits réservés.</small>
+    <address>
+      <!-- Remplacez par vos liens -->
+      <a href="#" rel="me">LinkedIn</a> ·
+      <a href="#" rel="me">GitHub</a> ·
+      <a href="mailto:contact@exemple.com">contact@exemple.com</a>
+    </address>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
